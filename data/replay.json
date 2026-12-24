@@ -1,0 +1,545 @@
+[
+  {
+    "turn": 0,
+    "state": {
+      "arm": {
+        "x": 44.9,
+        "y": -1.1,
+        "z": 26.2,
+        "roll": -3.14,
+        "pitch": 0.06,
+        "yaw": 0.0
+      },
+      "gripper": {
+        "width": 7.7
+      }
+    },
+    "action": null,
+    "outcome": null,
+    "executed": 0,
+    "success": false,
+    "bowl_z_cm": 89.8404,
+    "plate_z_cm": 90.25,
+    "xy_cm": 11.6934,
+    "contact": false,
+    "on": false
+  },
+  {
+    "turn": 1,
+    "state": {
+      "arm": {
+        "x": 50.3,
+        "y": 3.2,
+        "z": 26.5,
+        "roll": 3.14,
+        "pitch": 0.03,
+        "yaw": 0.01
+      },
+      "gripper": {
+        "width": 7.9
+      }
+    },
+    "action": {
+      "arm": {
+        "x": 5.4,
+        "y": 4.3,
+        "z": 0.3,
+        "roll": 0.0,
+        "pitch": -0.03,
+        "yaw": 0.01
+      },
+      "gripper": {
+        "width": 0.0
+      }
+    },
+    "outcome": "reached",
+    "executed": 8,
+    "success": false,
+    "bowl_z_cm": 89.8404,
+    "plate_z_cm": 90.25,
+    "xy_cm": 11.6934,
+    "contact": false,
+    "on": false
+  },
+  {
+    "turn": 2,
+    "state": {
+      "arm": {
+        "x": 56.0,
+        "y": 7.7,
+        "z": 25.8,
+        "roll": 3.14,
+        "pitch": 0.04,
+        "yaw": 0.01
+      },
+      "gripper": {
+        "width": 7.9
+      }
+    },
+    "action": {
+      "arm": {
+        "x": 5.7,
+        "y": 4.5,
+        "z": -0.8,
+        "roll": 0.0,
+        "pitch": -0.01,
+        "yaw": 0.0
+      },
+      "gripper": {
+        "width": 0.0
+      }
+    },
+    "outcome": "reached",
+    "executed": 8,
+    "success": false,
+    "bowl_z_cm": 89.8404,
+    "plate_z_cm": 90.25,
+    "xy_cm": 11.6934,
+    "contact": false,
+    "on": false
+  },
+  {
+    "turn": 3,
+    "state": {
+      "arm": {
+        "x": 60.6,
+        "y": 10.6,
+        "z": 22.6,
+        "roll": 3.14,
+        "pitch": 0.04,
+        "yaw": 0.01
+      },
+      "gripper": {
+        "width": 7.9
+      }
+    },
+    "action": {
+      "arm": {
+        "x": 4.6,
+        "y": 2.9,
+        "z": -3.2,
+        "roll": 0.0,
+        "pitch": -0.01,
+        "yaw": 0.0
+      },
+      "gripper": {
+        "width": 0.0
+      }
+    },
+    "outcome": "reached",
+    "executed": 7,
+    "success": false,
+    "bowl_z_cm": 89.8404,
+    "plate_z_cm": 90.25,
+    "xy_cm": 11.6934,
+    "contact": false,
+    "on": false
+  },
+  {
+    "turn": 4,
+    "state": {
+      "arm": {
+        "x": 64.1,
+        "y": 12.6,
+        "z": 17.0,
+        "roll": 3.13,
+        "pitch": 0.06,
+        "yaw": 0.01
+      },
+      "gripper": {
+        "width": 7.9
+      }
+    },
+    "action": {
+      "arm": {
+        "x": 3.3,
+        "y": 1.9,
+        "z": -5.5,
+        "roll": 0.0,
+        "pitch": 0.01,
+        "yaw": 0.0
+      },
+      "gripper": {
+        "width": 0.0
+      }
+    },
+    "outcome": "reached",
+    "executed": 6,
+    "success": false,
+    "bowl_z_cm": 89.8404,
+    "plate_z_cm": 90.25,
+    "xy_cm": 11.6934,
+    "contact": false,
+    "on": false
+  },
+  {
+    "turn": 5,
+    "state": {
+      "arm": {
+        "x": 64.3,
+        "y": 14.3,
+        "z": 11.3,
+        "roll": 3.11,
+        "pitch": 0.09,
+        "yaw": 0.01
+      },
+      "gripper": {
+        "width": 8.0
+      }
+    },
+    "action": {
+      "arm": {
+        "x": 0.2,
+        "y": 1.8,
+        "z": -5.7,
+        "roll": -0.02,
+        "pitch": 0.03,
+        "yaw": 0.0
+      },
+      "gripper": {
+        "width": 0.0
+      }
+    },
+    "outcome": "reached",
+    "executed": 7,
+    "success": false,
+    "bowl_z_cm": 89.8404,
+    "plate_z_cm": 90.25,
+    "xy_cm": 11.6934,
+    "contact": false,
+    "on": false
+  },
+  {
+    "turn": 6,
+    "state": {
+      "arm": {
+        "x": 61.6,
+        "y": 15.6,
+        "z": 4.4,
+        "roll": 3.11,
+        "pitch": 0.09,
+        "yaw": 0.01
+      },
+      "gripper": {
+        "width": 8.0
+      }
+    },
+    "action": {
+      "arm": {
+        "x": -2.7,
+        "y": 1.2,
+        "z": -6.8,
+        "roll": -0.01,
+        "pitch": 0.01,
+        "yaw": 0.0
+      },
+      "gripper": {
+        "width": 0.0
+      }
+    },
+    "outcome": "reached",
+    "executed": 8,
+    "success": false,
+    "bowl_z_cm": 89.8404,
+    "plate_z_cm": 90.25,
+    "xy_cm": 11.6934,
+    "contact": false,
+    "on": false
+  },
+  {
+    "turn": 7,
+    "state": {
+      "arm": {
+        "x": 60.6,
+        "y": 15.6,
+        "z": 2.7,
+        "roll": 3.11,
+        "pitch": 0.09,
+        "yaw": 0.01
+      },
+      "gripper": {
+        "width": 8.0
+      }
+    },
+    "action": {
+      "arm": {
+        "x": -0.9,
+        "y": 0.1,
+        "z": -1.7,
+        "roll": 0.0,
+        "pitch": 0.0,
+        "yaw": 0.0
+      },
+      "gripper": {
+        "width": 0.0
+      }
+    },
+    "outcome": "reached",
+    "executed": 5,
+    "success": false,
+    "bowl_z_cm": 89.8404,
+    "plate_z_cm": 90.25,
+    "xy_cm": 11.6934,
+    "contact": false,
+    "on": false
+  },
+  {
+    "turn": 8,
+    "state": {
+      "arm": {
+        "x": 59.5,
+        "y": 15.7,
+        "z": 1.1,
+        "roll": 3.12,
+        "pitch": 0.05,
+        "yaw": -0.01
+      },
+      "gripper": {
+        "width": 1.0
+      }
+    },
+    "action": {
+      "arm": {
+        "x": -1.1,
+        "y": 0.1,
+        "z": -1.6,
+        "roll": 0.01,
+        "pitch": -0.04,
+        "yaw": -0.02
+      },
+      "gripper": {
+        "width": -8.0
+      }
+    },
+    "outcome": "reached",
+    "executed": 11,
+    "success": false,
+    "bowl_z_cm": 89.8241,
+    "plate_z_cm": 90.25,
+    "xy_cm": 11.6999,
+    "contact": false,
+    "on": false
+  },
+  {
+    "turn": 9,
+    "state": {
+      "arm": {
+        "x": 61.4,
+        "y": 16.3,
+        "z": 6.3,
+        "roll": 3.12,
+        "pitch": 0.02,
+        "yaw": -0.08
+      },
+      "gripper": {
+        "width": 0.7
+      }
+    },
+    "action": {
+      "arm": {
+        "x": 1.9,
+        "y": 0.6,
+        "z": 5.2,
+        "roll": 0.0,
+        "pitch": -0.04,
+        "yaw": -0.07
+      },
+      "gripper": {
+        "width": 0.0
+      }
+    },
+    "outcome": "reached",
+    "executed": 8,
+    "success": false,
+    "bowl_z_cm": 94.4685,
+    "plate_z_cm": 90.25,
+    "xy_cm": 9.5126,
+    "contact": false,
+    "on": false
+  },
+  {
+    "turn": 10,
+    "state": {
+      "arm": {
+        "x": 65.4,
+        "y": 16.4,
+        "z": 11.4,
+        "roll": 3.11,
+        "pitch": -0.01,
+        "yaw": -0.14
+      },
+      "gripper": {
+        "width": 0.4
+      }
+    },
+    "action": {
+      "arm": {
+        "x": 4.1,
+        "y": 0.1,
+        "z": 5.1,
+        "roll": -0.01,
+        "pitch": -0.02,
+        "yaw": -0.06
+      },
+      "gripper": {
+        "width": 0.0
+      }
+    },
+    "outcome": "reached",
+    "executed": 12,
+    "success": false,
+    "bowl_z_cm": 98.5157,
+    "plate_z_cm": 90.25,
+    "xy_cm": 5.1607,
+    "contact": false,
+    "on": false
+  },
+  {
+    "turn": 11,
+    "state": {
+      "arm": {
+        "x": 69.1,
+        "y": 16.3,
+        "z": 13.1,
+        "roll": 3.11,
+        "pitch": -0.01,
+        "yaw": -0.17
+      },
+      "gripper": {
+        "width": 0.4
+      }
+    },
+    "action": {
+      "arm": {
+        "x": 3.4,
+        "y": -0.1,
+        "z": 1.7,
+        "roll": 0.01,
+        "pitch": -0.02,
+        "yaw": -0.03
+      },
+      "gripper": {
+        "width": 0.0
+      }
+    },
+    "outcome": "reached",
+    "executed": 7,
+    "success": false,
+    "bowl_z_cm": 100.2479,
+    "plate_z_cm": 90.25,
+    "xy_cm": 1.4702,
+    "contact": false,
+    "on": false
+  },
+  {
+    "turn": 12,
+    "state": {
+      "arm": {
+        "x": 71.8,
+        "y": 15.9,
+        "z": 11.9,
+        "roll": 3.14,
+        "pitch": -0.02,
+        "yaw": -0.2
+      },
+      "gripper": {
+        "width": 0.4
+      }
+    },
+    "action": {
+      "arm": {
+        "x": 2.8,
+        "y": -0.4,
+        "z": -1.2,
+        "roll": 0.02,
+        "pitch": 0.0,
+        "yaw": -0.03
+      },
+      "gripper": {
+        "width": 0.0
+      }
+    },
+    "outcome": "reached",
+    "executed": 13,
+    "success": false,
+    "bowl_z_cm": 99.1189,
+    "plate_z_cm": 90.25,
+    "xy_cm": 1.8952,
+    "contact": false,
+    "on": false
+  },
+  {
+    "turn": 13,
+    "state": {
+      "arm": {
+        "x": 72.9,
+        "y": 15.7,
+        "z": 8.3,
+        "roll": -3.13,
+        "pitch": -0.01,
+        "yaw": -0.21
+      },
+      "gripper": {
+        "width": 0.4
+      }
+    },
+    "action": {
+      "arm": {
+        "x": 1.2,
+        "y": -0.2,
+        "z": -3.6,
+        "roll": 0.01,
+        "pitch": 0.03,
+        "yaw": -0.01
+      },
+      "gripper": {
+        "width": 0.0
+      }
+    },
+    "outcome": "reached",
+    "executed": 14,
+    "success": false,
+    "bowl_z_cm": 95.5591,
+    "plate_z_cm": 90.25,
+    "xy_cm": 2.9341,
+    "contact": false,
+    "on": false
+  },
+  {
+    "turn": 14,
+    "state": {
+      "arm": {
+        "x": 70.5,
+        "y": 16.3,
+        "z": 3.0,
+        "roll": 3.13,
+        "pitch": 0.04,
+        "yaw": -0.18
+      },
+      "gripper": {
+        "width": 0.7
+      }
+    },
+    "action": {
+      "arm": {
+        "x": -2.1,
+        "y": 0.6,
+        "z": -5.1,
+        "roll": -0.02,
+        "pitch": 0.05,
+        "yaw": 0.03
+      },
+      "gripper": {
+        "width": 0.0
+      }
+    },
+    "outcome": "done",
+    "executed": 5,
+    "success": true,
+    "bowl_z_cm": 90.8361,
+    "plate_z_cm": 90.2018,
+    "xy_cm": 0.3832,
+    "contact": true,
+    "on": true
+  }
+]

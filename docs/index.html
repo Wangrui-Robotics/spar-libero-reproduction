@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="SPAR-9B Fast 的 LIBERO 评测复现。查看双相机动作回放、2,000 局实测数据与 18 局失败记录。">
+<title>SPAR-9B · LIBERO 评测复现</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav><a class="brand" href="#overview"><i aria-hidden="true"></i>Wangrui Robotics</a>
+<div><a href="#replay">动作回放</a><a href="#results">逐局记录</a><a href="https://github.com/Wangrui-Robotics/spar-libero-reproduction">GitHub ↗</a></div></nav></header>
+<main id="overview">
+<div class="intro">
+  <div><small>ROBOT LEARNING　/　LIBERO–2000</small><h1>SPAR-9B <em>Fast</em> 评测复现</h1>
+  <p>使用官方权重，在单张 A800 80GB 上完成 40 个任务，每个任务测试 50 个初始状态。</p></div>
+  <span class="tag">仿真评测　·　离线数据</span>
+</div>
+<section id="metrics" aria-label="评测摘要"></section>
+<section class="viewer" id="replay">
+  <div class="head"><div><small>01　/　DUAL-CAMERA REPLAY</small><h2>把盘子和小烤盅之间的黑碗放到盘子上</h2></div><b id="index"></b></div>
+  <div class="scene">
+    <figure><img id="agentview" alt="固定相机看到的桌面和机械臂"><figcaption>01　固定相机</figcaption></figure>
+    <figure><img id="wrist" alt="腕部相机看到的桌面和夹爪"><figcaption>02　腕部相机</figcaption></figure>
+    <aside><div class="sub"><span>本轮反馈</span><strong id="outcome"></strong></div>
+      <div class="dist"><span>碗与盘中心的水平距离</span><div><b id="distance"></b> cm</div></div>
+      <div class="sub"><span>夹爪开度</span><b id="gap"></b></div>
+      <div class="sub"><span>累计控制步</span><b id="steps"></b></div>
+      <div class="sub"><span>碗盘接触</span><b id="contact"></b></div>
+      <p id="note"></p>
+    </aside>
+  </div>
+  <div class="controls"><button id="play">播放</button><button id="prev" aria-label="上一轮">←</button>
+  <input id="progress" type="range" min="0" max="14" value="0" aria-label="选择回放轮次"><button id="next" aria-label="下一轮">→</button>
+  <button id="last">看终局</button></div>
+  <div class="caption">独立调试局 · 14 轮，119 个控制步。按轮展示原始观测，播放间隔经过缩短。该局不计入下方 2,000 局。</div>
+</section>
+<section id="results">
+  <div class="head"><div><small>02　/　BENCHMARK</small><h2>从总体成功率查到每一次尝试</h2></div><a href="https://arxiv.org/html/2612.22941v1">论文表 3 ↗</a></div>
+  <p>点击任务组筛选。横条中的橙色标出失败局，差值以百分点计算。</p>
+  <div id="suites"></div>
+  <div class="box">
+    <div class="filters"><select id="suite" aria-label="任务组"><option value="">全部任务组</option></select>
+    <select id="status" aria-label="结果"><option value="lost">只看失败</option><option value="all">全部结果</option><option value="won">只看成功</option></select>
+    <input id="query" type="search" aria-label="搜索编号或任务" placeholder="输入局号、任务关键词或结束标记">
+    <button id="clear">重置</button></div>
+    <div class="scroll"><table><thead><tr><th>局号</th><th>任务组 / 起点</th><th>任务</th><th>轮次</th><th>控制步</th><th>均值 ms</th><th>结束标记</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <div class="pager"><span id="count" aria-live="polite"></span><div><button id="back">上一页</button><button id="more">下一页</button></div></div>
+  </div>
+</section>
+<section class="explain">
+  <div><small>03　/　FAILURE ANALYSIS</small><h2>为什么动作可解析，任务仍会失败？</h2>
+  <p>第 70 局的 21 轮动作都能解析，但执行完 220 个控制步后仍未完成放碗。18 个失败样本都用完了各自的步数预算，其中 15 个标为 budget，2 个为 stopped，1 个为 reached。</p>
+  <p>结束标记描述最后一轮的状态。要判断是没夹稳、放偏还是路径绕远，需要再检查逐帧轨迹。</p></div>
+  <div><small>04　/　SCOPE</small><h2>如何读这份结果？</h2><p>评测使用双相机观测和完整历史。延迟统计取每局第 2 轮起的全部请求中位数，包含客户端开销。5 局超过 60 轮，均失败。</p>
+  <p>页面展示已保存的仿真记录。独立的宇树动作适配练习仅在仿真中进行。未重训完整 9B，也未验证真机抓放。</p></div>
+</section>
+<footer><a href="https://github.com/Wangrui-Robotics/spar-libero-reproduction">代码及复核方法 ↗</a>
+<span>原始观测由 <a href="https://github.com/Lifelong-Robot-Learning/LIBERO">LIBERO</a> 仿真生成 · <a href="https://github.com/manyuan97/spar">SPAR</a> · <a href="https://github.com/Wangrui-Robotics/spar-libero-reproduction/blob/main/attribution/README.md">来源与许可</a></span></footer>
+</main>
+<script src="data.js"></script><script src="app.js"></script>
+</body></html>

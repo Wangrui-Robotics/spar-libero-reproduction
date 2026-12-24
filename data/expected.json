@@ -1,0 +1,58 @@
+{
+  "episodes": 2000,
+  "wins": 1982,
+  "success_pct": 99.1,
+  "delta_pp": -0.45,
+  "suites": {
+    "Spatial": {
+      "wins": 492,
+      "n": 500,
+      "pct": 98.4,
+      "paper": 500,
+      "gap_pp": -1.6
+    },
+    "Object": {
+      "wins": 500,
+      "n": 500,
+      "pct": 100.0,
+      "paper": 500,
+      "gap_pp": 0.0
+    },
+    "Goal": {
+      "wins": 495,
+      "n": 500,
+      "pct": 99.0,
+      "paper": 499,
+      "gap_pp": -0.8
+    },
+    "Long": {
+      "wins": 495,
+      "n": 500,
+      "pct": 99.0,
+      "paper": 492,
+      "gap_pp": 0.6
+    }
+  },
+  "failures": {
+    "budget": 15,
+    "stopped": 2,
+    "reached": 1
+  },
+  "failures_at_step_cap": 18,
+  "perfect_tasks": 30,
+  "turns": 41906,
+  "parsed": 41906,
+  "steps": 353754,
+  "episode_seconds": 45380.956,
+  "mean_ms": 867.07,
+  "warm_median_ms": 868.12,
+  "turns_over_60_ids": [
+    1359,
+    1573,
+    1592,
+    1653,
+    1990
+  ],
+  "wins_by_turn_60": 1982,
+  "max_success_turns": 56
+}

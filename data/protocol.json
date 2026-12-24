@@ -1,0 +1,77 @@
+{
+  "model": {
+    "id": "manyuan97/SPAR-9B-RL-LIBERO-Fast",
+    "revision": "687eef37396ac265732b496f26148beadee94365",
+    "listed_file_bytes": 18839736883,
+    "architecture": "Qwen3_5ForConditionalGeneration",
+    "weight_file": "model.safetensors",
+    "weight_sha256": "c32cd0c48bedc1b59ffc67f556e1fe34144c8aa13d6066adee20011cd5782606",
+    "weight_bytes": 18819729424,
+    "parameter_count": 9409813744,
+    "parameter_dtypes": {
+      "F32": 3840,
+      "BF16": 9409809904
+    }
+  },
+  "spar": "1beeabecbd701b15431e3da9e3a0fb98577b5cd48630de252ec67a0f51111c52",
+  "libero": "8f1084e3132a39270c3a13ebe37270a43ece2a01",
+  "backend": "http",
+  "renderer": "egl",
+  "mode": "fast",
+  "seed": 7,
+  "pilot_included": false,
+  "episode_group_size": 25,
+  "settings": {
+    "temperature": 0.2,
+    "top_p": 0.95,
+    "camera_size": 512,
+    "compact_window": 0,
+    "image_limit": 1016,
+    "MAX_MODEL_LEN": 260096,
+    "MAX_TURNS": 0,
+    "PRECISION": "bf16",
+    "TP": 1,
+    "ENFORCE_ALOG_FP32": 1
+  },
+  "hardware": {
+    "gpu": "NVIDIA A800 80GB PCIe",
+    "driver": "595.71.05",
+    "total_MiB": 81920,
+    "sampled_peak_MiB": 68843,
+    "python": "3.12.3",
+    "vllm": "0.34.0",
+    "torch": "2.14.0",
+    "transformers": "5.22.2"
+  },
+  "server_alias": "spar-9b",
+  "paper": {
+    "success": 1991,
+    "episodes": 2000,
+    "success_rate_pct": 99.55,
+    "wins_per_500": [
+      500,
+      500,
+      499,
+      492
+    ]
+  },
+  "caps": {
+    "libero_spatial": 220,
+    "libero_object": 280,
+    "libero_goal": 300,
+    "libero_10": 520
+  },
+  "upstream_file_sha256_lf": {
+    "examples/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "spar/__init__.py": "579ab1c8b5ace87b4d19c79651c2eecd942445a80a3887979d149ad8cbc5a854",
+    "examples/eval/eval_libero.py": "b611796a3a478e9ec6e880cbddaaaa50b382b6bb6c0b283ccd1b41e4626556f2",
+    "examples/eval/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "spar/inference/__init__.py": "14cc456d39002171ce39a2ca776c95609477aab72ea7a85aa87015b4c17a6491",
+    "spar/inference/edge_engine.py": "64c733a7bd6b068b5b1e8698422ae4edbd496583c7bc3682b6b191fc63b0d371",
+    "spar/inference/suffix_spec.py": "cf4de310524ebe49c6c0fb7b9ea9fe53afa9a130558b42ae69758503d47e93b2"
+  },
+  "provenance": {
+    "original_manifest_sha256": "23e7e69cae0813a5a8d0458d7719c89e35eccafc45244f5f8d8090cd2e726bf1",
+    "original_summary_sha256": "68237074d815d5b8cd1395f925c189d555344c7140e6153e4e136345b6588bfe"
+  }
+}
